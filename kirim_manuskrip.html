@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kirim Manuskrip - Ma Chung Press</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-gray-100 overflow-x-hidden">
+<div class="relative flex min-h-screen flex-col">
+<!-- Top Navigation Bar -->
+<div class="w-full bg-white dark:bg-[#1a2230] border-b border-[#f0f2f4] dark:border-gray-800 sticky top-0 z-50">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1280px] mx-auto w-full">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#111318] dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Ma Chung Press</h2>
+</div>
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Katalog Buku</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Jurnal</a>
+<a class="text-sm font-medium text-primary" href="#">Kirim Naskah</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Kontak</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex w-64 items-center rounded-lg bg-[#f0f2f4] dark:bg-gray-800 px-3 h-10">
+<span class="material-symbols-outlined text-[#616f89] text-[20px]">search</span>
+<input class="w-full bg-transparent border-none text-sm text-[#111318] dark:text-white placeholder-[#616f89] focus:ring-0" placeholder="Cari buku atau jurnal..."/>
+</div>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-blue-700 transition-colors">
+                        Masuk
+                    </button>
+<button class="lg:hidden p-2 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+<main class="flex-1 w-full max-w-[1280px] mx-auto px-4 md:px-10 py-8 flex flex-col gap-12">
+<!-- Hero Section -->
+<div class="@container rounded-xl overflow-hidden shadow-sm">
+<div class="flex min-h-[400px] flex-col gap-6 bg-cover bg-center bg-no-repeat items-center justify-center p-8 text-center relative" data-alt="Abstract blue library background with overlay" style='background-image: linear-gradient(rgba(17, 82, 212, 0.85) 0%, rgba(16, 22, 34, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFZ4SYLORFDvcIxqMd3HNo4w6lWWE3EVPknUGRIrTLsFdMaiUXCkitsDNVd5lPQcMHqXp72Xg9Y6RD8jHOLubUSLO9aQVHDVfT9CwkucZ-U0lW625J-PHqQXcGYSCqGN-uqihvcT8loItgxjrXSitsD8IcUz34PDS4QYPuNVKaDPG_FfLqAnirFmNLh7oG0OFmWsVReuamXrKGkQCwlFQcHtiNn_fVKBKz8T2-WT6nCTmV7WgP-y4dF_EuvY28MQ6SBxldqzQFMPov");'>
+<div class="flex flex-col gap-4 max-w-[720px] relative z-10">
+<h1 class="text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
+                            Kirim Manuskrip Anda
+                        </h1>
+<h2 class="text-white/90 text-base md:text-lg font-normal leading-relaxed">
+                            Bergabunglah dengan penulis-penulis terbaik dan terbitkan karya ilmiah Anda bersama Ma Chung Press. Kami memfasilitasi penerbitan buku ajar, monograf, dan jurnal ilmiah bereputasi.
+                        </h2>
+</div>
+<div class="flex gap-4 relative z-10 mt-2">
+<button class="flex items-center justify-center rounded-lg h-12 px-6 bg-white text-primary text-base font-bold hover:bg-gray-100 transition-colors" onclick="document.getElementById('submission-form').scrollIntoView({behavior: 'smooth'})">
+                            Mulai Pengajuan
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-12 px-6 bg-transparent border border-white text-white text-base font-bold hover:bg-white/10 transition-colors" onclick="document.getElementById('guidelines').scrollIntoView({behavior: 'smooth'})">
+                            Pelajari Panduan
+                        </button>
+</div>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Main Content Column -->
+<div class="flex-1 flex flex-col gap-10">
+<!-- Templates Section -->
+<section class="flex flex-col gap-6" id="templates">
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111318] dark:text-white text-2xl font-bold leading-tight">Unduh Template</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-base">Pastikan naskah Anda sesuai dengan standar kami dengan menggunakan template resmi berikut.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<a class="flex gap-4 rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] p-5 hover:border-primary hover:shadow-md transition-all group" href="#">
+<div class="text-primary bg-primary/10 p-3 rounded-lg h-fit group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">description</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold">Template Buku Ajar</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">Format .docx untuk penyusunan buku ajar universitas.</p>
+<span class="text-primary text-sm font-bold mt-2 flex items-center gap-1">Download <span class="material-symbols-outlined text-[16px]">download</span></span>
+</div>
+</a>
+<a class="flex gap-4 rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] p-5 hover:border-primary hover:shadow-md transition-all group" href="#">
+<div class="text-primary bg-primary/10 p-3 rounded-lg h-fit group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">article</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold">Template Monograf</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">Format .docx untuk penyusunan monograf hasil penelitian.</p>
+<span class="text-primary text-sm font-bold mt-2 flex items-center gap-1">Download <span class="material-symbols-outlined text-[16px]">download</span></span>
+</div>
+</a>
+</div>
+</section>
+<!-- Guidelines Accordions -->
+<section class="flex flex-col gap-6" id="guidelines">
+<h2 class="text-[#111318] dark:text-white text-2xl font-bold leading-tight border-b border-[#f0f2f4] dark:border-gray-800 pb-3">Panduan &amp; Persyaratan</h2>
+<div class="flex flex-col gap-3">
+<details class="flex flex-col rounded-lg border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] px-5 py-2 group" open="">
+<summary class="flex cursor-pointer items-center justify-between py-3 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">format_shapes</span>
+<p class="text-[#111318] dark:text-white text-base font-bold">Persyaratan Format Naskah</p>
+</div>
+<span class="material-symbols-outlined text-[#616f89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="text-[#616f89] dark:text-gray-300 text-sm leading-relaxed pb-4 pl-9">
+<ul class="list-disc space-y-2">
+<li>Naskah harus diketik dalam format Microsoft Word (.doc/.docx).</li>
+<li>Font Times New Roman atau Cambria ukuran 12, spasi 1.5.</li>
+<li>Margin halaman: Atas 3cm, Bawah 3cm, Kiri 4cm, Kanan 3cm (ukuran A4).</li>
+<li>Panjang naskah buku minimal 50 halaman, jurnal 10-15 halaman.</li>
+<li>Gambar dan tabel harus memiliki resolusi tinggi (min. 300 dpi).</li>
+</ul>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] px-5 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between py-3 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">style</span>
+<p class="text-[#111318] dark:text-white text-base font-bold">Gaya Sitasi (Citation Style)</p>
+</div>
+<span class="material-symbols-outlined text-[#616f89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="text-[#616f89] dark:text-gray-300 text-sm leading-relaxed pb-4 pl-9">
+<p class="mb-2">Ma Chung Press menggunakan gaya selingkung APA (American Psychological Association) Edisi ke-7.</p>
+<p>Disarankan menggunakan aplikasi manajemen referensi seperti Mendeley atau Zotero untuk memastikan konsistensi sitasi dan daftar pustaka.</p>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] px-5 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between py-3 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">gavel</span>
+<p class="text-[#111318] dark:text-white text-base font-bold">Etika Publikasi</p>
+</div>
+<span class="material-symbols-outlined text-[#616f89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="text-[#616f89] dark:text-gray-300 text-sm leading-relaxed pb-4 pl-9">
+<p>Penulis harus menjamin bahwa naskah adalah karya asli, belum pernah dipublikasikan sebelumnya, dan tidak sedang dalam proses review di penerbit lain. Plagiarisme dalam bentuk apapun tidak akan ditoleransi.</p>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] px-5 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between py-3 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">sync_alt</span>
+<p class="text-[#111318] dark:text-white text-base font-bold">Proses Review</p>
+</div>
+<span class="material-symbols-outlined text-[#616f89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="text-[#616f89] dark:text-gray-300 text-sm leading-relaxed pb-4 pl-9">
+<p>Setiap naskah yang masuk akan melalui proses Double-Blind Peer Review oleh minimal dua mitra bestari yang ahli di bidangnya. Proses ini memakan waktu rata-rata 4-8 minggu.</p>
+</div>
+</details>
+</div>
+</section>
+</div>
+<!-- Form Column -->
+<div class="w-full lg:w-[480px]">
+<div class="sticky top-24 bg-white dark:bg-[#1a2230] border border-[#dbdfe6] dark:border-gray-700 rounded-xl p-6 shadow-sm" id="submission-form">
+<div class="mb-6">
+<h3 class="text-xl font-bold text-[#111318] dark:text-white">Formulir Pengajuan Online</h3>
+<p class="text-sm text-[#616f89] dark:text-gray-400 mt-1">Lengkapi data di bawah untuk mengirim naskah.</p>
+</div>
+<form class="flex flex-col gap-4">
+<!-- Name -->
+<div class="flex flex-col gap-1">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Nama Penulis Utama</label>
+<input class="w-full rounded-lg border-[#dbdfe6] dark:border-gray-600 bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-white p-3 text-sm focus:border-primary focus:ring-primary" placeholder="Nama Lengkap dengan Gelar" type="text"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-1">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Email Korespondensi</label>
+<input class="w-full rounded-lg border-[#dbdfe6] dark:border-gray-600 bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-white p-3 text-sm focus:border-primary focus:ring-primary" placeholder="contoh@universitas.ac.id" type="email"/>
+</div>
+<!-- Affiliation -->
+<div class="flex flex-col gap-1">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Afiliasi / Institusi</label>
+<input class="w-full rounded-lg border-[#dbdfe6] dark:border-gray-600 bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-white p-3 text-sm focus:border-primary focus:ring-primary" placeholder="Nama Universitas / Lembaga" type="text"/>
+</div>
+<!-- Title -->
+<div class="flex flex-col gap-1">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Judul Naskah</label>
+<input class="w-full rounded-lg border-[#dbdfe6] dark:border-gray-600 bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-white p-3 text-sm focus:border-primary focus:ring-primary" placeholder="Judul lengkap naskah Anda" type="text"/>
+</div>
+<!-- Abstract -->
+<div class="flex flex-col gap-1">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Abstrak Singkat</label>
+<textarea class="w-full rounded-lg border-[#dbdfe6] dark:border-gray-600 bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-white p-3 text-sm focus:border-primary focus:ring-primary" placeholder="Maksimal 250 kata" rows="3"></textarea>
+</div>
+<!-- File Upload Area -->
+<div class="flex flex-col gap-1 mt-2">
+<label class="text-sm font-bold text-[#111318] dark:text-gray-200">Unggah File Naskah</label>
+<div class="relative flex flex-col items-center justify-center w-full h-32 border-2 border-[#dbdfe6] dark:border-gray-600 border-dashed rounded-lg cursor-pointer bg-white dark:bg-gray-800 hover:bg-[#f8f9fa] dark:hover:bg-gray-700 transition-colors group">
+<div class="flex flex-col items-center justify-center pt-5 pb-6 text-center">
+<span class="material-symbols-outlined text-[#616f89] mb-2 group-hover:text-primary transition-colors">cloud_upload</span>
+<p class="mb-1 text-sm text-[#616f89]"><span class="font-semibold text-primary">Klik untuk upload</span> atau drag and drop</p>
+<p class="text-xs text-[#616f89]">DOC, DOCX, atau PDF (Maks. 10MB)</p>
+</div>
+<input class="hidden" id="dropzone-file" type="file"/>
+</div>
+</div>
+<!-- Checkbox -->
+<div class="flex items-start gap-2 mt-2">
+<input class="mt-1 rounded border-gray-300 text-primary focus:ring-primary" id="agree" type="checkbox"/>
+<label class="text-xs text-[#616f89] dark:text-gray-400 leading-normal" for="agree">
+                                    Saya menyatakan bahwa naskah ini adalah karya asli dan saya menyetujui <a class="text-primary hover:underline" href="#">Syarat &amp; Ketentuan</a> Ma Chung Press.
+                                </label>
+</div>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-12 bg-primary text-white text-base font-bold hover:bg-blue-700 transition-colors shadow-md hover:shadow-lg" type="button">
+                                Kirim Naskah
+                            </button>
+</form>
+</div>
+<!-- Contact Card Small -->
+<div class="mt-6 rounded-lg bg-[#f0f2f4] dark:bg-[#1a2230] p-4 border border-transparent dark:border-gray-700">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">support_agent</span>
+<div>
+<h4 class="font-bold text-sm text-[#111318] dark:text-white">Butuh Bantuan?</h4>
+<p class="text-xs text-[#616f89] dark:text-gray-400 mt-1">Hubungi tim editorial kami jika Anda mengalami kendala teknis.</p>
+<a class="text-primary text-xs font-bold mt-2 inline-block hover:underline" href="mailto:press@machung.ac.id">press@machung.ac.id</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto border-t border-[#f0f2f4] dark:border-gray-800 bg-white dark:bg-[#1a2230] py-8">
+<div class="max-w-[1280px] mx-auto px-4 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-2 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-primary">menu_book</span>
+<span class="font-bold text-sm">Ma Chung Press © 2023</span>
+</div>
+<div class="flex gap-6 text-sm text-[#616f89] dark:text-gray-400">
+<a class="hover:text-primary" href="#">Privasi</a>
+<a class="hover:text-primary" href="#">Syarat Penggunaan</a>
+<a class="hover:text-primary" href="#">Bantuan</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

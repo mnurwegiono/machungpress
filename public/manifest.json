@@ -1,0 +1,21 @@
+{
+  "name": "Ma Chung Press",
+  "short_name": "MCPress",
+  "description": "Layanan Penerbitan dan Toko Buku Universitas Ma Chung",
+  "start_url": "/machungpress/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a264a",
+  "icons": [
+    {
+      "src": "img/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

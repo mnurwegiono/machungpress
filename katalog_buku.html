@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Katalog Buku Ma Chung Press</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white font-display flex flex-col min-h-screen">
+<!-- Header / Navigation -->
+<header class="bg-white dark:bg-[#1a2130] border-b border-[#f0f2f4] dark:border-[#2a3441] sticky top-0 z-50">
+<div class="px-4 lg:px-40 flex justify-center py-3">
+<div class="flex items-center justify-between w-full max-w-[1200px]">
+<div class="flex items-center gap-4 text-[#111318] dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] hidden md:block">Ma Chung Press</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Tentang Kami</a>
+<a class="text-sm font-medium leading-normal text-primary font-bold" href="#">Katalog</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Kontak</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-blue-700 transition-colors">
+<span class="truncate">Login</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Layout -->
+<main class="flex-1 flex flex-col items-center w-full px-4 lg:px-40 py-8">
+<div class="w-full max-w-[1200px] flex flex-col gap-8">
+<!-- Hero / Heading Section -->
+<div class="bg-white dark:bg-[#1a2130] rounded-xl p-8 shadow-sm flex flex-col md:flex-row justify-between items-end gap-6 border border-gray-100 dark:border-gray-800">
+<div class="flex flex-col gap-2 max-w-2xl">
+<h1 class="text-3xl md:text-4xl font-black leading-tight tracking-[-0.033em] text-[#111318] dark:text-white">Katalog Publikasi</h1>
+<p class="text-[#616f89] dark:text-gray-400 text-base font-normal leading-normal">Temukan koleksi buku akademik, jurnal penelitian, dan karya ilmiah terbaru dari civitas akademika Universitas Ma Chung.</p>
+</div>
+<!-- Search Bar -->
+<div class="w-full md:w-auto md:min-w-[400px]">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-lg h-12 bg-[#f0f2f4] dark:bg-[#2a3441] overflow-hidden focus-within:ring-2 ring-primary transition-all">
+<div class="flex items-center justify-center pl-4 pr-2 text-[#616f89] dark:text-gray-400">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-base text-[#111318] dark:text-white placeholder:text-[#616f89] focus:ring-0 h-full py-0" placeholder="Cari judul buku, penulis, atau ISBN..."/>
+</div>
+</label>
+</div>
+</div>
+<!-- Content Area: Sidebar + Grid -->
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-64 flex-shrink-0 flex flex-col gap-6">
+<!-- Categories -->
+<div class="bg-white dark:bg-[#1a2130] p-5 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="flex items-center gap-2 mb-4 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-[20px]">category</span>
+<h3 class="font-bold text-lg">Kategori</h3>
+</div>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="form-checkbox rounded text-primary focus:ring-primary h-5 w-5 border-gray-300 dark:border-gray-600 dark:bg-gray-800" type="checkbox"/>
+<span class="text-sm font-medium group-hover:text-primary transition-colors">Semua Kategori</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded text-primary focus:ring-primary h-5 w-5 border-gray-300 dark:border-gray-600 dark:bg-gray-800" type="checkbox"/>
+<span class="text-sm text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">Sains &amp; Teknologi</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded text-primary focus:ring-primary h-5 w-5 border-gray-300 dark:border-gray-600 dark:bg-gray-800" type="checkbox"/>
+<span class="text-sm text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">Ekonomi &amp; Bisnis</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded text-primary focus:ring-primary h-5 w-5 border-gray-300 dark:border-gray-600 dark:bg-gray-800" type="checkbox"/>
+<span class="text-sm text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">Bahasa &amp; Sastra</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded text-primary focus:ring-primary h-5 w-5 border-gray-300 dark:border-gray-600 dark:bg-gray-800" type="checkbox"/>
+<span class="text-sm text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">Ilmu Sosial</span>
+</label>
+</div>
+</div>
+<!-- Year Slider -->
+<div class="bg-white dark:bg-[#1a2130] p-5 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-[20px]">date_range</span>
+<h3 class="font-bold text-lg">Tahun Terbit</h3>
+</div>
+</div>
+<div class="px-2 pt-4 pb-2">
+<div class="flex h-1 w-full rounded-sm bg-[#dbdfe6] dark:bg-gray-700 relative items-center">
+<div class="absolute left-[10%] right-[30%] h-1 bg-primary rounded-sm"></div>
+<div class="absolute left-[10%] size-4 bg-white border-2 border-primary rounded-full shadow cursor-pointer hover:scale-110 transition-transform -translate-x-2"></div>
+<div class="absolute right-[30%] size-4 bg-white border-2 border-primary rounded-full shadow cursor-pointer hover:scale-110 transition-transform translate-x-2"></div>
+</div>
+<div class="flex justify-between mt-4 text-xs font-medium text-gray-500 dark:text-gray-400">
+<span>2015</span>
+<span>2024</span>
+</div>
+</div>
+</div>
+<!-- Filter Button Mobile Only -->
+<button class="lg:hidden w-full h-10 bg-white dark:bg-[#1a2130] border border-gray-300 dark:border-gray-600 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+                        Filter Lanjutan
+                    </button>
+</aside>
+<!-- Book Grid -->
+<div class="flex-1 flex flex-col gap-6">
+<!-- Sorting & Results Count -->
+<div class="flex flex-wrap items-center justify-between gap-4 pb-2">
+<p class="text-sm font-medium text-gray-600 dark:text-gray-400">Menampilkan <span class="text-[#111318] dark:text-white font-bold">12</span> dari <span class="text-[#111318] dark:text-white font-bold">48</span> buku</p>
+<div class="flex items-center gap-2">
+<span class="text-sm text-gray-500 dark:text-gray-400">Urutkan:</span>
+<div class="relative group">
+<button class="flex items-center gap-2 h-9 px-3 bg-white dark:bg-[#1a2130] border border-gray-200 dark:border-gray-700 rounded-lg text-sm font-medium hover:border-primary transition-colors">
+                                    Terbaru
+                                    <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<!-- Dropdown placeholder (hidden) -->
+</div>
+</div>
+</div>
+<!-- Grid Container -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6">
+<!-- Book Card 1 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Manajemen Strategis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover with abstract minimalist design in blue and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfD2xP5j9CMhKVzLJa-Gm_HrnXh2xfY_MviygOnnthc57PtRI4M5W3AH0Ip8PF2X10TtVW9cdksYTB7Yg72DXPp3e6EiCZStKgpeelCLxPmpAnICEy4MU2lUHXMTO4BvEtyU1RzOqbOHi0mxTJg1VL7mGao_Z7v9NChdKpgGJ7EKbuMR3Qlg--BGrlmcyRH387uF7mTSTXUNBVaetvK7ocTFWQ7OEu7R0dgA1MNTkkq6VZcV3-zZwNHZ1z6CjoipPgT-FFNDNnZU4U"/>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-primary shadow-sm">
+                                    Buku Ajar
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Pengantar Manajemen Strategis Era Digital</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Dr. Budi Santoso, M.M.</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-[#111318] dark:text-white">Rp 85.000</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Book Card 2 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Kimia Organik Lanjut" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover featuring chemical structures and molecules" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABCUfOn2KvXMNfaPyfb3G61NitxLraghRl5yNIHGbHpdlZs3WlHMnNUndXUorjt_f4ZrecmFgdhvFiwetkL41nOPSF1iHsCreb6v8FLsjBfjp7DF2EtFdblOHFspS1U-_Ff5tLa7S_x4WhO8HcSK0k-bn8VhAF7qDHcr9op8lCIfMQFf_7nRDz5f4_PaGkgrL2dP26WnmqMTqIUZvR9tZpMam3shXAMLP4T8WpNlBg78QkAnjFvRZxuqNSY_qzZnkNuwc28ahlMNLH"/>
+<div class="absolute top-3 right-3 bg-primary/90 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-white shadow-sm">
+                                    Open Access
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Dasar-Dasar Kimia Organik Sintesis</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Prof. Siti Aminah, Ph.D.</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-green-600 dark:text-green-400">Gratis (PDF)</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Book Card 3 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Sastra Indonesia Modern" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover showing minimalist typography on a textured paper background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHOfkUnpPFHJWAa3O7AvzQ5xmLIRk2CAEIMrkIEZR_KxGbS70EOO3hH_sb-0kQsVKiztKWOhxNg8Mwy174kUYODxl-cRqd5JG9ZH9DDKjeSmwF8DbD1UbonozYdw3_IdmEr0Fep3F6qsktP3QNdND6jmBkc9IHHyOMNu35VEOVfSSASyXEBM4dtLxxt307qpgU1cl2C61EVd76pnY6ToyVY8v5bjY4MevGGOskK5Zot1mvkJ7JthByFRpK2xn4HTG7FYPUQjpv_3TA"/>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Antologi Puisi: Suara dari Kampus</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Tim Penulis Ma Chung</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-[#111318] dark:text-white">Rp 55.000</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Book Card 4 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Teknologi Informasi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover with technological pattern background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWfieWcpprvs3aZJFO_8HqJaURXSImxQmPkkKXv6xAYH-ng_nRhn21L5jdtfz6u3wEPXIBEDPYvzYJqz7F6Wx-xbXF8q4s47tGhaAbsX-WMYrMHGw-4zKLW60ezLolV4L5RkmjppPzx3ky3QCeU9sK3YY-Jkb278TN-bW7aZX83W0Rc-j-2Y2BD_F6OG6EQGfb6OYA7vKhoi_sBQIsPxp8Fx73UkEmzebL2nLA4t1jF54SfTsBe54JUARpTJ-Urz6Ac44kXtqvdozU"/>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Algoritma &amp; Struktur Data: Pendekatan Praktis</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Ir. Andi Wijaya, M.Kom.</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-[#111318] dark:text-white">Rp 95.000</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Book Card 5 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Akuntansi Dasar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover showing a close up of a graph and financial report" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsUKY1rTRJwl-DOqTFcUz41sfnDRgljDIJ-q6tVC1DGoM4w3-NYROhnpzLgjcPxDznZW1-6UX4FxQFQCvam7YETwcvqiQbD58rMpSaUAKQuQLMQKtJUPRvQvnGOdso26Z3Ockvq2W773wt_zlhaT9K2HewGbTrgjwaghwGTC-ag6SfIjllbwQEGziTVm7kikMOQXgLC0Ynw07bzBBG-oi5V0o9AuJU_XqeW6NgV3pFCp9q5HAWXpbZ_8eoDi245xtjQ8RK4H4bmLDI"/>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Prinsip Dasar Akuntansi Keuangan</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Dra. Lilis Suryani, M.Ak.</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-[#111318] dark:text-white">Rp 110.000</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Book Card 6 -->
+<div class="group flex flex-col bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Mandarin Business" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Book cover depicting chinese characters on a scroll" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFD2Eb94ghQCIz2uw9w8lToLf8ly6GP7DuTyUldoaKB8c7Oeypmp316g3Em86y_5y42BXPFViJ7n4RUCKCE4ESDO8CDwxPCkyOQw-uZ0HZzUTjFpocJPeku7k6akaUpSWCogGlZiwmNGM3x4mjeT3Z1OQ0KQfXkOD9vVLu04vKIhaGUtky-H4a6qWkNwzkoX8-thPE6_0WrZiBPNTFfKFid9s9XPQVXAGuoa2dTEx3BomqcAaoJFoNKtQxcfQ2LHFyV0u1aGQLKSP8"/>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-primary shadow-sm">
+                                    Best Seller
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-3">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white leading-snug line-clamp-2 group-hover:text-primary transition-colors">Bahasa Mandarin untuk Bisnis: Tingkat Menengah</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Wang Li, M.Ed.</p>
+</div>
+<div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<span class="text-sm font-bold text-[#111318] dark:text-white">Rp 75.000</span>
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-center gap-2 mt-8 py-4">
+<button class="flex items-center justify-center size-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2130] text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-800 disabled:opacity-50">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-lg bg-primary text-white font-bold text-sm shadow-md shadow-primary/30">1</button>
+<button class="flex items-center justify-center size-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2130] text-gray-700 dark:text-gray-200 font-medium text-sm hover:bg-gray-50 dark:hover:bg-gray-800">2</button>
+<button class="flex items-center justify-center size-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2130] text-gray-700 dark:text-gray-200 font-medium text-sm hover:bg-gray-50 dark:hover:bg-gray-800">3</button>
+<span class="flex items-center justify-center size-10 text-gray-500">...</span>
+<button class="flex items-center justify-center size-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2130] text-gray-700 dark:text-gray-200 font-medium text-sm hover:bg-gray-50 dark:hover:bg-gray-800">8</button>
+<button class="flex items-center justify-center size-10 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2130] text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#1a2130] border-t border-[#f0f2f4] dark:border-[#2a3441] mt-auto">
+<div class="px-4 lg:px-40 py-10 flex flex-col md:flex-row justify-between items-center md:items-start gap-8 max-w-[1200px] mx-auto w-full">
+<div class="flex flex-col gap-4 max-w-sm text-center md:text-left">
+<div class="flex items-center gap-3 justify-center md:justify-start text-[#111318] dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">Ma Chung Press</h2>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+                    Universitas Ma Chung<br/>
+                    Villa Puncak Tidar N-01, Malang<br/>
+                    Jawa Timur 65151
+                </p>
+<div class="flex gap-4 mt-2 justify-center md:justify-start">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-12 text-center md:text-left">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111318] dark:text-white">Layanan</h4>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">Penerbitan Buku</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">Jurnal Ilmiah</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">Konferensi</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111318] dark:text-white">Informasi</h4>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">Panduan Penulis</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">Kebijakan Privasi</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400 transition-colors" href="#">FAQ</a>
+</div>
+</div>
+</div>
+<div class="bg-[#f0f2f4] dark:bg-[#131924] py-4 text-center">
+<p class="text-xs text-gray-500 dark:text-gray-500">© 2024 Ma Chung Press. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

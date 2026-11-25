@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Keranjang Belanja - Ma Chung Press</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for better look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navbar -->
+<header class="bg-white dark:bg-[#1a202c] border-b border-[#f0f2f4] dark:border-gray-800 sticky top-0 z-50">
+<div class="max-w-[1440px] mx-auto px-4 md:px-10 py-3 flex items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-3 text-slate-900 dark:text-white" href="#">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight">Ma Chung Press</h2>
+</a>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Katalog Buku</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Tentang Kami</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Kontak</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 flex-1 justify-end max-w-xl">
+<div class="hidden md:flex flex-1 relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-100 dark:bg-gray-800 border-none rounded-lg focus:ring-2 focus:ring-primary/50 outline-none text-sm" placeholder="Cari judul buku, penulis..." type="text"/>
+</div>
+<div class="flex gap-2">
+<button class="relative p-2 hover:bg-slate-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 size-2 bg-red-500 rounded-full"></span>
+</button>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="md:hidden p-2 hover:bg-slate-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-[1280px] mx-auto px-4 md:px-10 py-6 md:py-10">
+<!-- Breadcrumbs -->
+<nav class="flex mb-6 text-sm text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">Beranda</a>
+<span class="mx-2">/</span>
+<a class="hover:text-primary transition-colors" href="#">Toko</a>
+<span class="mx-2">/</span>
+<span class="text-slate-900 dark:text-slate-200 font-medium">Keranjang Belanja</span>
+</nav>
+<!-- Page Heading -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 gap-4">
+<div>
+<h1 class="text-3xl md:text-4xl font-black tracking-tight text-slate-900 dark:text-white mb-2">Keranjang Belanja</h1>
+<p class="text-slate-500 dark:text-slate-400">Anda memiliki 3 buku dalam keranjang.</p>
+</div>
+<a class="text-primary font-medium hover:underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+                Lanjut Belanja
+            </a>
+</div>
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Cart Items List -->
+<div class="flex-1 w-full">
+<!-- Mobile Card View (Hidden on larger screens) -->
+<div class="lg:hidden flex flex-col gap-4 mb-8">
+<!-- Item 1 Mobile -->
+<div class="bg-white dark:bg-[#1a202c] p-4 rounded-xl border border-slate-200 dark:border-gray-700 flex gap-4">
+<div class="w-20 h-28 shrink-0 rounded-lg bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Book cover of Metodologi Penelitian Kualitatif" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXq3CM8DIp8RFPzTsx6Ae7enBKYH8DoIiGhfWSZgEl2KAvIed5Vvqz2jD6UlAiANT5dHQnIWeO_GzzPZj1wfGjL23G-fMqg3KlNRRYJ5qcZ0QqWb6UBFvCyeUCJqOapi6Amwo1WxEPlNprH9KBv2knHSZhpgzbfr_D-RSpB1p4VGXf6V-3yFA1r_OTlzeVMkJNjZAMDn2NJ_S7apf0Tq7Rb3tEwvRzaOCOL_9JWuERPaDr10QgdE_3-U4iZBGl0Rurs50MlFk6n87E"/>
+</div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-2">Metodologi Penelitian Kualitatif</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Prof. Dr. Burhan Bungin</p>
+</div>
+<div class="flex items-end justify-between mt-3">
+<div class="font-bold text-primary">Rp 150.000</div>
+<div class="flex items-center border border-slate-200 dark:border-gray-700 rounded-lg bg-slate-50 dark:bg-gray-800">
+<button class="px-2 py-1 text-slate-500 hover:text-primary"><span class="material-symbols-outlined text-sm">remove</span></button>
+<input class="w-8 text-center bg-transparent border-none text-sm p-0 focus:ring-0" type="text" value="1"/>
+<button class="px-2 py-1 text-slate-500 hover:text-primary"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 Mobile -->
+<div class="bg-white dark:bg-[#1a202c] p-4 rounded-xl border border-slate-200 dark:border-gray-700 flex gap-4">
+<div class="w-20 h-28 shrink-0 rounded-lg bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Book cover of Manajemen Pemasaran Global" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf5VbCguEEwGTQc30PbR0yRo40Vf3jTXp_cLThFZe8NPXe0HRMVeatgmIIWgPSo1WWrcUUxdjrHUc6q0H4o9BAPLtjixmmdX01WZMnIXiuaFW9kaOIGKVUKsngmJMzzyb9zUqK4T_FHGC1WMvzW4bpFvCA-9xP6IgO1EwuERmMV2fTaAfyblKpjcL4mCnJTTCIrRalCwY3IoX8kuFTHMVCaVgpxG9qQTT_QnL9XvrUresc2ZXQu8XBL67GCVMMEjvNMU0PhTISC7M5"/>
+</div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-2">Manajemen Pemasaran Global</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Dr. Kotler &amp; Keller</p>
+</div>
+<div class="flex items-end justify-between mt-3">
+<div class="font-bold text-primary">Rp 120.000</div>
+<div class="flex items-center border border-slate-200 dark:border-gray-700 rounded-lg bg-slate-50 dark:bg-gray-800">
+<button class="px-2 py-1 text-slate-500 hover:text-primary"><span class="material-symbols-outlined text-sm">remove</span></button>
+<input class="w-8 text-center bg-transparent border-none text-sm p-0 focus:ring-0" type="text" value="2"/>
+<button class="px-2 py-1 text-slate-500 hover:text-primary"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Desktop Table View -->
+<div class="hidden lg:block overflow-hidden rounded-xl border border-slate-200 dark:border-gray-700 bg-white dark:bg-[#1a202c] shadow-sm">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-slate-50 dark:bg-gray-800/50 border-b border-slate-200 dark:border-gray-700 text-slate-500 dark:text-slate-400 text-sm uppercase tracking-wider font-semibold">
+<th class="px-6 py-4">Produk Buku</th>
+<th class="px-6 py-4 w-32">Harga</th>
+<th class="px-6 py-4 w-40 text-center">Kuantitas</th>
+<th class="px-6 py-4 w-32 text-right">Subtotal</th>
+<th class="px-6 py-4 w-16"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-gray-800">
+<!-- Item 1 -->
+<tr class="group hover:bg-slate-50 dark:hover:bg-gray-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-20 shrink-0 rounded-md bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Book cover of Metodologi Penelitian Kualitatif" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBthjPhgWft2f5HsdCojfY_tLqU6p5f68kAPWOLokOjjRsFYZ-tcaAvC1WheetM6lRBsRWZG4UpWMBplDuwjLdWgrdlgVkPOKDsXJF6xCgGFjlMh29dlr-nfjSe3XPYD4fUk8eITWojGBYSh6z-Eeqv4fd94_lsfMOhzd_ifKb01H6Ll6VQkzFDZ2BWCvBgSjBlD3OvJXF_6xR4c4bTIkDnb8L6cvsznDXM6qLN0JAF14FXnsRmmtIU7pQWzOWELyE8dv1e_3mmhqhs"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white text-base">Metodologi Penelitian Kualitatif</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Prof. Dr. Burhan Bungin</p>
+<span class="inline-block mt-1 text-xs px-2 py-0.5 rounded bg-slate-100 dark:bg-gray-700 text-slate-600 dark:text-slate-300">Hardcover</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm font-medium text-slate-600 dark:text-slate-300">
+                                    Rp 150.000
+                                </td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center border border-slate-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-900 w-fit mx-auto">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<input class="w-10 text-center bg-transparent border-none text-slate-900 dark:text-white font-medium p-0 focus:ring-0" type="text" value="1"/>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</td>
+<td class="px-6 py-4 text-right font-bold text-slate-900 dark:text-white">
+                                    Rp 150.000
+                                </td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500 transition-colors p-2 rounded-full hover:bg-red-50 dark:hover:bg-red-900/20" title="Hapus Item">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</td>
+</tr>
+<!-- Item 2 -->
+<tr class="group hover:bg-slate-50 dark:hover:bg-gray-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-20 shrink-0 rounded-md bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Book cover of Manajemen Pemasaran Global" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVQH36hGuvb5g45NbVWh6TkGA3W6nG7TY9Zwhf1WaY7P4BEBdBgvcBBPuyrPjezw4iuORl9M1xw_mFQEIZYBG3HaGjmVLRyIkJr6jawsOhE9_96ljwbhQ7VscFDuYZ7-Eo_OE3f0pNKdAXuH4cUekzBW_DUvSGLQalxp_z37a3omQv69MLQ5yUGY_fI9rFTJ5UToETt5HVEOp8Hoe1yQk8CgDR8zTf00i3qAvb9Ifmri1fCcUVBHqDkBTSBo1EjHFxYjm_GSwufv1m"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white text-base">Manajemen Pemasaran Global</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Dr. Kotler &amp; Keller</p>
+<span class="inline-block mt-1 text-xs px-2 py-0.5 rounded bg-slate-100 dark:bg-gray-700 text-slate-600 dark:text-slate-300">Softcover</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm font-medium text-slate-600 dark:text-slate-300">
+                                    Rp 120.000
+                                </td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center border border-slate-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-900 w-fit mx-auto">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<input class="w-10 text-center bg-transparent border-none text-slate-900 dark:text-white font-medium p-0 focus:ring-0" type="text" value="2"/>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</td>
+<td class="px-6 py-4 text-right font-bold text-slate-900 dark:text-white">
+                                    Rp 240.000
+                                </td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500 transition-colors p-2 rounded-full hover:bg-red-50 dark:hover:bg-red-900/20" title="Hapus Item">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</td>
+</tr>
+<!-- Item 3 -->
+<tr class="group hover:bg-slate-50 dark:hover:bg-gray-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-20 shrink-0 rounded-md bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Book cover of Teknik Penulisan Ilmiah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN2JeQVEFbRkXPLWShS82GAC8hoP_Jl30L0h-fR2WVc2yN5CCvcfNkjwOGuyC2oWJf0q3yHPPhqqHOmHnqmY_yWsaBbh-CVUW77izfHqHea9edDeJ3XUzcRHLSe_60qeKdyP1Tu7V8pmYPBRmdpSo1fbZcxV8WqpIU86Q26pEjnCzb-99nnJdxcHhJr9rZJsbaVltXY48fksq82FRvf-Rq6Wp9S7MuZS1ug_t3T1dYNvIw9CKFGr5ghCUeiw5Ekl06vuWdplDasSeY"/>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white text-base">Teknik Penulisan Ilmiah</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Tim Ma Chung Press</p>
+<span class="inline-block mt-1 text-xs px-2 py-0.5 rounded bg-slate-100 dark:bg-gray-700 text-slate-600 dark:text-slate-300">Softcover</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm font-medium text-slate-600 dark:text-slate-300">
+                                    Rp 95.000
+                                </td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center border border-slate-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-900 w-fit mx-auto">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<input class="w-10 text-center bg-transparent border-none text-slate-900 dark:text-white font-medium p-0 focus:ring-0" type="text" value="1"/>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</td>
+<td class="px-6 py-4 text-right font-bold text-slate-900 dark:text-white">
+                                    Rp 95.000
+                                </td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500 transition-colors p-2 rounded-full hover:bg-red-50 dark:hover:bg-red-900/20" title="Hapus Item">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Coupon Code Mobile (optional, shown here for structure) -->
+<div class="mt-6 flex flex-col sm:flex-row gap-4 lg:hidden">
+<input class="flex-1 bg-white dark:bg-[#1a202c] border border-slate-200 dark:border-gray-700 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/50 outline-none" placeholder="Kode Promo / Kupon" type="text"/>
+<button class="px-6 py-3 bg-slate-200 dark:bg-gray-700 text-slate-800 dark:text-white font-semibold rounded-lg hover:bg-slate-300 dark:hover:bg-gray-600 transition-colors">Gunakan</button>
+</div>
+</div>
+<!-- Order Summary Sidebar -->
+<div class="w-full lg:w-[380px] shrink-0">
+<div class="sticky top-24 space-y-6">
+<!-- Summary Card -->
+<div class="bg-white dark:bg-[#1a202c] p-6 rounded-xl border border-slate-200 dark:border-gray-700 shadow-sm flex flex-col h-full">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-6">Ringkasan Pesanan</h2>
+<div class="space-y-4 mb-6 pb-6 border-b border-slate-100 dark:border-gray-700">
+<div class="flex justify-between items-center text-slate-600 dark:text-slate-400">
+<span>Subtotal (4 item)</span>
+<span class="font-medium text-slate-900 dark:text-white">Rp 485.000</span>
+</div>
+<div class="flex justify-between items-center text-slate-600 dark:text-slate-400">
+<span>Estimasi Ongkir</span>
+<span class="text-sm italic text-slate-400">Dihitung saat checkout</span>
+</div>
+<div class="flex justify-between items-center text-slate-600 dark:text-slate-400">
+<span>Pajak (PPN 11%)</span>
+<span class="font-medium text-slate-900 dark:text-white">Rp 53.350</span>
+</div>
+</div>
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="block text-sm text-slate-500 dark:text-slate-400 mb-1">Total Bayar</span>
+<span class="text-3xl font-black text-primary tracking-tight">Rp 538.350</span>
+</div>
+</div>
+<button class="w-full py-4 bg-primary hover:bg-primary/90 text-white text-lg font-bold rounded-xl shadow-lg shadow-primary/30 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+                            Lanjut ke Pembayaran
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="mt-6 flex items-center justify-center gap-2 text-slate-400 text-sm">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>Pembayaran Aman &amp; Terenkripsi</span>
+</div>
+</div>
+<!-- Promo Code Box (Desktop) -->
+<div class="hidden lg:block bg-white dark:bg-[#1a202c] p-6 rounded-xl border border-slate-200 dark:border-gray-700 shadow-sm">
+<label class="block text-sm font-semibold text-slate-900 dark:text-white mb-3">Punya Kode Promo?</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-slate-50 dark:bg-gray-800 border border-slate-200 dark:border-gray-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-primary/50 outline-none text-sm" placeholder="Masukkan kode" type="text"/>
+<button class="px-4 py-2 bg-slate-800 dark:bg-gray-700 text-white text-sm font-semibold rounded-lg hover:bg-slate-700 transition-colors">Gunakan</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recommendations Section -->
+<section class="mt-16 md:mt-24">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Buku Lainnya yang Mungkin Anda Suka</h2>
+<a class="text-primary font-semibold hover:underline text-sm" href="#">Lihat Semua</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<!-- Rec Item 1 -->
+<a class="group flex flex-col" href="#">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800 mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Book cover of Creative Design Principles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDTCliKHFrddA15YNSmxt0oQgOXdf3zvfxsTi9chHW36rZ_VhBDezHij2R5i-bRS5gBLExyLgEBkVQX58_96ym2fDPvDs51Q5AWJWxhMtHVaWdyi4ElgF-icoMAzXD9hZK17rUS_8ckEWbZRmkD4I41BuHtABKJ7fHxXM4modzKt5F1cH4-5aRCN8irYX7tBOF6mCbjimr5YUessLW5-ew8dyv3KT-Gjyv8xTAEK5ajXQnwUwKpXRXrYlYCAup2cyjKjkTEVsxPKms"/>
+<button class="absolute bottom-3 right-3 p-2 bg-white/90 dark:bg-black/70 backdrop-blur-sm rounded-full shadow-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-1 group-hover:text-primary transition-colors">Creative Design Principles</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Jane Doe</p>
+<p class="font-bold text-slate-900 dark:text-white">Rp 180.000</p>
+</a>
+<!-- Rec Item 2 -->
+<a class="group flex flex-col" href="#">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800 mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Book cover of Modern Science" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWDXj3ABnorNDhXuOfrp5ZNoZxqggaEDlJp9vo80_1Z7l0wJ2xFubADAbVcAOKszfMAG1ouQ9z55KfeHUdhtQt2YRer5q79gohFOsU6kP9XfNHWs-SstCmERlkKEYCD7e2ldgZkxaMtGnqXzmUkQkWPMnCnvS3QNPb2ci4MFoE4cm3vVtfLnwLzw6shpbR8hca9lDzwIFhQq0sOp2Shv7Q9s76ZyVKuOoEaDau2ll4_f_B57CDBrA6w_vu7Z_eiMO7AplTazjAHLxc"/>
+<button class="absolute bottom-3 right-3 p-2 bg-white/90 dark:bg-black/70 backdrop-blur-sm rounded-full shadow-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-1 group-hover:text-primary transition-colors">Modern Science</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Alan Smith</p>
+<p class="font-bold text-slate-900 dark:text-white">Rp 210.000</p>
+</a>
+<!-- Rec Item 3 -->
+<a class="group flex flex-col" href="#">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800 mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Book cover of Philosophy 101" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiFMZhhGk-Zq_ySwR3xSC522kAKYd30H9BiL39bvEi15Kv03Azx7qq4BdbsJ9zKV0Zg6XH8owfbPWNoqPcFnwxlO0BRcBn8G3A0jBRfvEKBhYh2H9rjOb0m-faFb9InYqwNFaxO-yawzVjSCqG6v3gdRdEOPS8OK1NeQFJTl1IXXSeg-R7XozvvEBn4m93zNTaPHGcVMTdVrMjpz-2ButMDHzQ4GyRLeI8ow1K88UxK85h6pWotIu67gw2EKs-u4oErE-BVeQkMPgx"/>
+<button class="absolute bottom-3 right-3 p-2 bg-white/90 dark:bg-black/70 backdrop-blur-sm rounded-full shadow-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-1 group-hover:text-primary transition-colors">Philosophy 101</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Dr. Strange</p>
+<p class="font-bold text-slate-900 dark:text-white">Rp 95.000</p>
+</a>
+<!-- Rec Item 4 -->
+<a class="group flex flex-col" href="#">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800 mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Book cover of Advanced Mathematics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY21cOL7xrOQ48hmZ1vd-RU45VU87YuR-Uq65NxKUL2VibviIPFeVqlZnBXV0cd0x_9P7oz7MaOxAyGVPK7K4UTJS1XMgryeU5nQ6HPV9SrM9PIVw1RhDQozyR5_FUU340qwRH1GDR6_iyrLMreLDkdq9kfvPQISyoh_y0g2tt2Gs9KOlR1nm1cWQQ0TMT4GoG5QgdlanoWEiEnJDd41DJSFiiegxbXGLuNtYUO5dl5vQ2R_6BDHJevpy8gMTitiMVIIesqIsm80Le"/>
+<button class="absolute bottom-3 right-3 p-2 bg-white/90 dark:bg-black/70 backdrop-blur-sm rounded-full shadow-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-1 group-hover:text-primary transition-colors">Advanced Mathematics</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Euler Project</p>
+<p class="font-bold text-slate-900 dark:text-white">Rp 175.000</p>
+</a>
+<!-- Rec Item 5 (Hidden on mobile) -->
+<a class="hidden lg:flex group flex-col" href="#">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800 mb-3 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Book cover of Sejarah Indonesia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFmK7UL2EbyUnbE88VCS8v1jHtRlg0GaNnKnis7ZCkFD-qM3NUdQ6ietdLkyIaitsepDgll81KFTDTj0sb_I15VKAtht1sRvtPpXXjooaHl-UYafY1DfhqV5UdKC9xCn6a_xHTu2h-2y3c-u_tBe42ZqrH_e8uWc0dzZM0flZiaKIgNsm2WQpjkAqYr0qIR3hMw1SCjpSTBvuPB538Ebz8-iJ7kRb-wOMYyaP7PuOhRGiAGNu9LIVD5lfffhMI1FpBacJz0ElNBfci"/>
+<button class="absolute bottom-3 right-3 p-2 bg-white/90 dark:bg-black/70 backdrop-blur-sm rounded-full shadow-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white line-clamp-1 group-hover:text-primary transition-colors">Sejarah Indonesia</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Pramoedya</p>
+<p class="font-bold text-slate-900 dark:text-white">Rp 130.000</p>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer Simple -->
+<footer class="bg-white dark:bg-[#1a202c] border-t border-[#f0f2f4] dark:border-gray-800 mt-auto py-8">
+<div class="max-w-[1440px] mx-auto px-10 text-center text-slate-500 dark:text-slate-400 text-sm">
+<p>© 2024 Ma Chung Press. Hak Cipta Dilindungi.</p>
+</div>
+</footer>
+</body></html>

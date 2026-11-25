@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beranda Ma Chung Press</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e232e",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white font-display overflow-x-hidden antialiased flex flex-col min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-surface-light dark:bg-surface-dark border-b border-[#f0f2f4] dark:border-[#2a3441] shadow-sm">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1440px] mx-auto w-full">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-[32px]">menu_book</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Ma Chung Press</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-9">
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Katalog Buku</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Layanan</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Tentang Kami</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Kontak</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 md:gap-8">
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#616f89] dark:text-gray-400 flex border-none bg-[#f0f2f4] dark:bg-[#2a3441] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111318] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f0f2f4] dark:bg-[#2a3441] focus:border-none h-full placeholder:text-[#616f89] dark:placeholder:text-gray-500 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Cari buku, penulis..." value=""/>
+</div>
+</label>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Masuk</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col items-center w-full">
+<!-- Hero Section -->
+<section class="w-full px-4 md:px-10 lg:px-40 py-5 flex justify-center bg-surface-light dark:bg-surface-dark">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="@container">
+<div class="flex flex-col gap-6 px-4 py-10 @[480px]:gap-8 @[864px]:flex-row-reverse items-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-lg @[480px]:h-auto @[480px]:min-w-[400px] @[864px]:w-1/2" data-alt="Modern abstract book cover design with blue geometric patterns" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5yLXvd3mOz0wfwVUJd9ZC-PnyG-Gza2wNIpArj_97HywdiQaJItFPtQCpZjvHyQ5SYx6Iz7SzlS5NqOZegw2a5Pcl_cDhwPOkD7eCKaedFM1879L2XMPJUJyKw4goYTlFVQxnxOi2oCT03nN3ryUo-6PZiZr8y7imL8s9YqW47dvA-eg2UjqLT_sXJxURCS5x6CkbEvX0fi4GF2XIjQN_W3XXZa2tGXOSPe2Dh3KNtU4i3BgLTWzlruzMxK4TFB_sNP8XsTc0GC8D");'></div>
+<div class="flex flex-col gap-6 @[480px]:min-w-[400px] @[480px]:gap-8 @[864px]:justify-center @[864px]:w-1/2">
+<div class="flex flex-col gap-2 text-left">
+<span class="text-primary font-bold tracking-wider uppercase text-xs">Penerbitan Resmi Universitas</span>
+<h1 class="text-[#111318] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl">
+                                    Menyebarkan Ilmu, Membangun Bangsa
+                                </h1>
+<h2 class="text-[#616f89] dark:text-gray-300 text-sm font-normal leading-relaxed @[480px]:text-base mt-2">
+                                    Ma Chung Press hadir sebagai pusat publikasi buku ajar, monograf, dan jurnal ilmiah berkualitas untuk mendukung ekosistem akademik yang unggul.
+                                </h2>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 text-white text-sm font-bold transition-all shadow-md hover:shadow-lg">
+<span>Lihat Katalog</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-6 bg-[#f0f2f4] dark:bg-[#2a3441] hover:bg-gray-200 dark:hover:bg-[#374151] text-[#111318] dark:text-white text-sm font-bold transition-colors">
+<span>Kirim Naskah</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section (Services) -->
+<section class="w-full px-4 md:px-10 lg:px-40 py-5 flex justify-center bg-background-light dark:bg-background-dark">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex flex-col gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-4 text-center items-center">
+<h1 class="text-[#111318] dark:text-white text-[28px] md:text-[32px] font-bold leading-tight max-w-[720px]">
+                            Layanan Penerbitan Kami
+                        </h1>
+<p class="text-[#616f89] dark:text-gray-400 text-base font-normal leading-normal max-w-[720px]">
+                            Kami menyediakan berbagai layanan profesional untuk mendukung kebutuhan akademik dan publikasi Anda.
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-0">
+<!-- Service 1 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbdfe6] dark:border-[#2a3441] bg-surface-light dark:bg-surface-dark p-6 flex-col shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary bg-primary/10 p-3 rounded-lg w-fit">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Pengajuan Naskah</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-relaxed">Panduan lengkap dan proses review transparan untuk penulis buku ajar &amp; monograf.</p>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbdfe6] dark:border-[#2a3441] bg-surface-light dark:bg-surface-dark p-6 flex-col shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary bg-primary/10 p-3 rounded-lg w-fit">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Pendaftaran ISBN</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-relaxed">Fasilitasi pendaftaran nomor ISBN resmi ke Perpustakaan Nasional RI.</p>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbdfe6] dark:border-[#2a3441] bg-surface-light dark:bg-surface-dark p-6 flex-col shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary bg-primary/10 p-3 rounded-lg w-fit">
+<span class="material-symbols-outlined">lock_open</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Akses Open Access</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-relaxed">Akses gratis ke berbagai jurnal dan publikasi ilmiah untuk civitas akademika.</p>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#dbdfe6] dark:border-[#2a3441] bg-surface-light dark:bg-surface-dark p-6 flex-col shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary bg-primary/10 p-3 rounded-lg w-fit">
+<span class="material-symbols-outlined">science</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Jurnal Ilmiah</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-relaxed">Portal pengelolaan dan penerbitan jurnal penelitian universitas.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Arrivals Section -->
+<section class="w-full px-4 md:px-10 lg:px-40 py-5 flex justify-center bg-surface-light dark:bg-surface-dark">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex items-center justify-between px-4 pb-4 pt-8">
+<h2 class="text-[#111318] dark:text-white text-[24px] font-bold leading-tight tracking-[-0.015em]">Publikasi Terbaru</h2>
+<a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline" href="#">
+                        Lihat Semua <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-4">
+<!-- Book 1 -->
+<div class="flex flex-col gap-3 pb-3 group cursor-pointer">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg shadow-sm group-hover:shadow-md transition-all overflow-hidden relative" data-alt="Book cover for Digital Economy Innovations with blue gradient background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCbJfVap6f14OyhDubSyuaSc6Xfs6rkASVsCiFidY0Yalcjz6UQB7dnKskot69WmyNKjauTSz3JbWfIQWiG-3fcEik9nVJZaR7o58R2LzeB9y6yezHN0blHLzEr1PyXYdcTZmHuTOnjbj9epymQ4fWk1_uUSr4ea6MB0heGGNR50wtxuDgXPsiQQJzvrgv1wV2Hx5FuE7UctmE1GX5jBq9QdKfOQbNRAJtcnOjdtjah9B_KoMXGIf6kOjgtomzNVh798UBJhvHNvyk");'>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight mb-1 group-hover:text-primary transition-colors">Inovasi Ekonomi Digital</p>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal">Dr. Budi Santoso</p>
+<p class="text-primary text-sm font-bold mt-2">Rp 85.000</p>
+</div>
+</div>
+<!-- Book 2 -->
+<div class="flex flex-col gap-3 pb-3 group cursor-pointer">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg shadow-sm group-hover:shadow-md transition-all overflow-hidden relative" data-alt="Book cover for Strategic Management featuring a chess piece" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7Xccq2y5ATye1DnW0gwVacnzK_IkaihElPuz77uKP_HS4OPJvTaqya9VxwNNnR9O-MjGfXVb3e7_XivnUgtllUma5cM_vrEfdO4EFNpTJmb7S-C0K7uia9W8H0MNAH8Ks2mP_1Ex3r9qOjWgU3eEvfk7FuBDH8i1U-JgrfMR1oPvWmOIYppjooGmpnEnaG_J7NH7Y3xx2meBbPNZmBqY_H_-Z_DkJDonMf7yl8yMEpwjnsVvUZQru7btW9ZeVnvGMq2AngEcr_moo");'>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight mb-1 group-hover:text-primary transition-colors">Manajemen Strategis</p>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal">Prof. Rina Wijaya</p>
+<p class="text-primary text-sm font-bold mt-2">Rp 120.000</p>
+</div>
+</div>
+<!-- Book 3 -->
+<div class="flex flex-col gap-3 pb-3 group cursor-pointer">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg shadow-sm group-hover:shadow-md transition-all overflow-hidden relative" data-alt="Book cover for Biotechnology Basics with DNA strand illustration" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSV-RuG0sOq4u-Esag01B7Rrblh7aTZoeu9M1LIDJE_hiJzJjNujrAwl58ybyxBWeN-ePUp_1uv6q3CDglq_OFcY6E9ZJ5ASINE9czJNUUGHc9Yt438eMxQvaAY_r60dhxzasraTV5x42OdsluUpZdJMC30OjUZZXLyhmcSdJ_qjm9d0ZgNgMTpXuMIsQP4Z4Ek7c7nkz8xjuZnqEa7pjJ4qEASKEp1InZc2gFKsK_MHSpztKz74ZjArPjYhMug5zbhR7JDDGG4Yv6");'>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight mb-1 group-hover:text-primary transition-colors">Dasar Bioteknologi</p>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal">Tim Peneliti Biologi</p>
+<p class="text-primary text-sm font-bold mt-2">Rp 95.000</p>
+</div>
+</div>
+<!-- Book 4 -->
+<div class="flex flex-col gap-3 pb-3 group cursor-pointer">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg shadow-sm group-hover:shadow-md transition-all overflow-hidden relative" data-alt="Book cover for Visual Communication Design with colorful abstract shapes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAegfTRq9gbIPQyt-4VGMN4zFOkZ5JXQgz9hdgIlgIkJtn3NQQTE5wCDqN290woWRY1TxG8YvJf_OV5ZIcbbx03xIYTgFXF1ayc9_H_Mi21rzdCqLei2F2zBZTgmsdm-IYtWcwmdz70OFeg0Mv7gtoQSZU5LzwN_Whi5vzxgmx_d63pEBD9zYyj-hzt2WlRpuuWgl2jqDDZKq99k2V2-8qShaH4zruQsMq6quGxRsQAPcyvHf7VHF7YJTMs00050wrx1Ilpm0nxJ3Hy");'>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight mb-1 group-hover:text-primary transition-colors">Desain Komunikasi Visual</p>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal">Andi Pratama, M.Ds</p>
+<p class="text-primary text-sm font-bold mt-2">Rp 110.000</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- News Section -->
+<section class="w-full px-4 md:px-10 lg:px-40 py-10 flex justify-center bg-background-light dark:bg-background-dark border-t border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex items-center justify-between px-4 pb-6">
+<h2 class="text-[#111318] dark:text-white text-[24px] font-bold leading-tight tracking-[-0.015em]">Berita &amp; Kegiatan</h2>
+<a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline" href="#">
+                        Lihat Berita Lainnya <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+<!-- News Item 1 -->
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm border border-[#dbdfe6] dark:border-[#2a3441] group cursor-pointer hover:shadow-md transition-all">
+<div class="h-40 w-full bg-cover bg-center" data-alt="People attending a book launch event in a library" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbnZxiGLToiKOdYAUK7x9JkUnU6gJ9Dv2TTZ7fCaRD-tlv0exnoayn-t-i3P32qNCjDgidiRRJZbSWzS6KxzCVZKHKC1ZgD8DTEc7DdGRg7tLhmMEyfLf5_JtGaHl60j8h8P71_6tZhLNfJ1wdl-eM9emQtb6CK9HxiRxKsTkyfHUwbDclV567qPWEfscUDNp5Q_vndmMCKTQ_ppMEGZUhLo1OSIB9yVXEtZyXuVzNs6Q6RhK9DcpHHt_KX3i99R_NX6DGZNWgIxHL");'></div>
+<div class="p-5 flex flex-col gap-2">
+<span class="text-xs font-bold text-primary uppercase tracking-wide">Event</span>
+<h3 class="text-[#111318] dark:text-white font-bold text-lg leading-snug group-hover:text-primary transition-colors">Peluncuran Buku Antologi Puisi Mahasiswa 2024</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm line-clamp-2">Ma Chung Press dengan bangga mempersembahkan karya sastra terbaru dari mahasiswa angkatan 2024.</p>
+<span class="text-[#616f89] dark:text-gray-500 text-xs mt-2 font-medium">12 Oktober 2024</span>
+</div>
+</div>
+<!-- News Item 2 -->
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm border border-[#dbdfe6] dark:border-[#2a3441] group cursor-pointer hover:shadow-md transition-all">
+<div class="h-40 w-full bg-cover bg-center" data-alt="Close up of writing a manuscript with a pen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfzkB2LQUEx1zHdbeXU8ql0ULtbKz57YbMh1JxyFgPE1etPDLK5Go3dRdCpKWJ719zY3tuZ_yICpfeFGuYbFdg-0U5HTqit7J4CDTUIRF7yOYNuxD4ACSFREMrLx1v-whvFXv29o0ig8w47B7miIk9Rshjhm08Zk0l2LNEaDQ96T7MRHtPxmtRW2gc175TOcmdWT30AORaZRMM_3ZQpKjRG37OeIB4jP6AyweXZSdH8xx6ccSaZczDBnZyb-MvHSAyjXg5od-8f28L");'></div>
+<div class="p-5 flex flex-col gap-2">
+<span class="text-xs font-bold text-primary uppercase tracking-wide">Pengumuman</span>
+<h3 class="text-[#111318] dark:text-white font-bold text-lg leading-snug group-hover:text-primary transition-colors">Call for Papers: Jurnal Manajemen Bisnis Vol. 5</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm line-clamp-2">Kami mengundang para peneliti dan dosen untuk mengirimkan naskah ilmiah terbaiknya.</p>
+<span class="text-[#616f89] dark:text-gray-500 text-xs mt-2 font-medium">05 Oktober 2024</span>
+</div>
+</div>
+<!-- News Item 3 -->
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm border border-[#dbdfe6] dark:border-[#2a3441] group cursor-pointer hover:shadow-md transition-all">
+<div class="h-40 w-full bg-cover bg-center" data-alt="Workshop session with a presentation on screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBP20SrCb46swj4K7_OkXAbgBKSk9lScK63HVZe75GnKy4PTtJsEs8I1SgBrfb9G-DYVOvPgMUvtgqVU3WP_88XrO_bDwJmTUszL_FmyhA_l3Y3XWtc9vvolDTAv2iUg9QGatlV5S_XJskLn0MyFPETf9SluRNsALCm2W7DZEogD5gAfIMxJvCJwcJE6ioZT7Seq7RMXOgR8Q2rHkMZ8dUWo7_MrtaiQap60doZ_wFCeYAL3occUZorrTTuuR13zFY-djfwg0j6sJgd");'></div>
+<div class="p-5 flex flex-col gap-2">
+<span class="text-xs font-bold text-primary uppercase tracking-wide">Workshop</span>
+<h3 class="text-[#111318] dark:text-white font-bold text-lg leading-snug group-hover:text-primary transition-colors">Workshop Penulisan Buku Ajar untuk Dosen</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm line-clamp-2">Tingkatkan kualitas bahan ajar Anda melalui workshop intensif bersama editor senior.</p>
+<span class="text-[#616f89] dark:text-gray-500 text-xs mt-2 font-medium">28 September 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-dark text-white pt-16 pb-8">
+<div class="max-w-[960px] mx-auto px-4 md:px-10 lg:px-4">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-4">
+<div class="size-6 flex items-center justify-center text-primary">
+<svg class="w-full h-full" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold">Ma Chung Press</h3>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Unit penerbitan resmi Universitas Ma Chung. Mendedikasikan diri untuk penyebaran ilmu pengetahuan melalui buku dan jurnal berkualitas.
+                    </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div>
+<h4 class="text-base font-bold mb-4 text-white">Jelajahi</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Beranda</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Katalog Buku</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Jurnal Ilmiah</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Berita</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-base font-bold mb-4 text-white">Layanan</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Kirim Naskah</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Cek Status</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Panduan Penulis</a></li>
+<li><a class="text-gray-400 text-sm hover:text-primary transition-colors" href="#">Mitra Distribusi</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-base font-bold mb-4 text-white">Kontak</h4>
+<ul class="flex flex-col gap-3">
+<li class="flex gap-3 text-gray-400 text-sm">
+<span class="material-symbols-outlined !text-base mt-0.5">location_on</span>
+<span>Villa Puncak Tidar N-01,<br/>Malang, Jawa Timur 65151</span>
+</li>
+<li class="flex gap-3 text-gray-400 text-sm">
+<span class="material-symbols-outlined !text-base mt-0.5">email</span>
+<span>press@machung.ac.id</span>
+</li>
+<li class="flex gap-3 text-gray-400 text-sm">
+<span class="material-symbols-outlined !text-base mt-0.5">phone</span>
+<span>(0341) 550 171</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-500 text-xs">© 2024 Ma Chung Press. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-white text-xs" href="#">Privacy Policy</a>
+<a class="text-gray-500 hover:text-white text-xs" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Masuk/Daftar - Ma Chung Press</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "primary-dark": "#0d3ca0",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white flex flex-col min-h-screen">
+<!-- Top Navigation -->
+<header class="w-full bg-white dark:bg-[#1a2230] border-b border-[#f0f2f4] dark:border-gray-800 sticky top-0 z-50">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-3 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-3 text-primary dark:text-white group" href="#">
+<div class="size-8 text-primary dark:text-white">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] text-[#111318] dark:text-white">Ma Chung Press</h2>
+</a>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-6 lg:gap-9">
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Katalog Buku</a>
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Jurnal</a>
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Tentang Kami</a>
+</div>
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-sm">
+<span class="truncate">Bantuan</span>
+</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-[#111318] dark:text-white cursor-pointer">menu</span>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex items-center justify-center py-10 px-4 sm:px-6">
+<div class="w-full max-w-6xl">
+<!-- Page Title Area -->
+<div class="text-center mb-10">
+<h1 class="text-[#111318] dark:text-white text-3xl md:text-4xl font-bold tracking-tight mb-3">Portal Layanan Ma Chung Press</h1>
+<p class="text-[#616f89] dark:text-gray-400 text-base md:text-lg max-w-2xl mx-auto">Masuk untuk mengakses koleksi digital atau daftar untuk mulai berlangganan jurnal dan buku terbaru kami.</p>
+</div>
+<!-- Authentication Card (Split Layout for Desktop) -->
+<div class="bg-white dark:bg-[#1a2230] rounded-2xl shadow-xl border border-[#e5e7eb] dark:border-gray-700 overflow-hidden flex flex-col md:flex-row relative">
+<!-- Divider for Desktop -->
+<div class="hidden md:block absolute top-10 bottom-10 left-1/2 w-[1px] bg-[#e5e7eb] dark:bg-gray-700 -translate-x-1/2"></div>
+<div class="hidden md:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-10 rounded-full bg-white dark:bg-[#1a2230] border border-[#e5e7eb] dark:border-gray-700 items-center justify-center z-10">
+<span class="text-xs font-bold text-[#616f89] dark:text-gray-400">ATAU</span>
+</div>
+<!-- LEFT SIDE: Login -->
+<div class="flex-1 p-8 lg:p-12 flex flex-col justify-center">
+<div class="max-w-md mx-auto w-full">
+<div class="mb-8">
+<h2 class="text-[#111318] dark:text-white text-2xl font-bold mb-2">Masuk</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">Selamat datang kembali! Silakan masukkan detail Anda.</p>
+</div>
+<form action="#" class="space-y-5">
+<!-- Email/User Input -->
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Email atau Username</span>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-[#616f89] text-[20px]">person</span>
+</div>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 pl-10 pr-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="Contoh: user@machung.ac.id" type="text"/>
+</div>
+</label>
+<!-- Password Input -->
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Password</span>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-[#616f89] text-[20px]">lock</span>
+</div>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 pl-10 pr-10 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="••••••••" type="password"/>
+<button class="absolute inset-y-0 right-0 pr-3 flex items-center text-[#616f89] hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</label>
+<!-- Options -->
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="form-checkbox rounded text-primary border-gray-300 focus:ring-primary size-4" type="checkbox"/>
+<span class="text-sm text-[#616f89] dark:text-gray-400">Ingat saya</span>
+</label>
+<a class="text-sm font-semibold text-primary hover:text-primary-dark transition-colors" href="#">Lupa Password?</a>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-bold h-12 rounded-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 mt-2" type="button">
+<span>Masuk Sekarang</span>
+<span class="material-symbols-outlined text-[20px]">login</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Mobile Divider -->
+<div class="md:hidden flex items-center gap-4 px-8 py-2">
+<div class="h-[1px] bg-[#e5e7eb] flex-1"></div>
+<span class="text-xs font-bold text-[#616f89]">ATAU</span>
+<div class="h-[1px] bg-[#e5e7eb] flex-1"></div>
+</div>
+<!-- RIGHT SIDE: Register -->
+<div class="flex-1 p-8 lg:p-12 flex flex-col justify-center bg-[#fcfcfd] dark:bg-[#151b26]">
+<div class="max-w-md mx-auto w-full">
+<div class="mb-8">
+<h2 class="text-[#111318] dark:text-white text-2xl font-bold mb-2">Daftar Akun Baru</h2>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">Bergabunglah untuk akses penuh ke jurnal dan buku.</p>
+</div>
+<form action="#" class="space-y-5">
+<!-- Full Name -->
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Nama Lengkap</span>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 px-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="Nama Anda" type="text"/>
+</label>
+<!-- Email Reg Input -->
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Alamat Email</span>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 px-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="email@contoh.com" type="email"/>
+</label>
+<!-- Password Reg Input -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Password</span>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 px-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="••••••••" type="password"/>
+</label>
+<label class="flex flex-col">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-medium mb-2">Konfirmasi</span>
+<input class="form-input w-full rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-white dark:bg-gray-800 text-[#111318] dark:text-white h-12 px-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-[#9ca3af]" placeholder="••••••••" type="password"/>
+</label>
+</div>
+<div class="text-xs text-[#616f89] dark:text-gray-400 mt-2">
+                                Dengan mendaftar, Anda menyetujui <a class="text-primary hover:underline" href="#">Syarat &amp; Ketentuan</a> serta <a class="text-primary hover:underline" href="#">Kebijakan Privasi</a> kami.
+                            </div>
+<!-- Register Button -->
+<button class="w-full bg-white dark:bg-gray-700 border border-[#dbdfe6] dark:border-gray-600 hover:bg-[#f3f4f6] dark:hover:bg-gray-600 text-[#111318] dark:text-white font-bold h-12 rounded-lg transition-all flex items-center justify-center gap-2 mt-2 group" type="button">
+<span>Buat Akun</span>
+<span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+<!-- Footer Simple -->
+<div class="mt-8 text-center text-sm text-[#9ca3af] dark:text-gray-500">
+<p>© 2024 Ma Chung Press. Hak Cipta Dilindungi.</p>
+<div class="flex justify-center gap-4 mt-2">
+<a class="hover:text-primary transition-colors" href="#">Bantuan</a>
+<span class="text-gray-300">•</span>
+<a class="hover:text-primary transition-colors" href="#">Privasi</a>
+<span class="text-gray-300">•</span>
+<a class="hover:text-primary transition-colors" href="#">Syarat</a>
+</div>
+</div>
+</div>
+</main>
+</body></html>
